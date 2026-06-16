@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <!-- SEO Meta Tags -->
+  <title>Projects — John Doe | Web Development &amp; Design Portfolio</title>
+  <meta name="description" content="Explore John Doe's portfolio of accessible web applications, full-stack projects, and UI/UX design case studies.">
+  <meta name="author" content="John Doe">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.johndoe.dev/projects.html">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Projects — John Doe | Web Development &amp; Design Portfolio">
+  <meta property="og:description" content="Explore John Doe's portfolio of accessible web applications and UI/UX design case studies.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.johndoe.dev/projects.html">
+  <meta property="og:image" content="https://www.johndoe.dev/images/og-projects.jpg">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Projects — John Doe",
+    "description": "Portfolio of accessible web applications and design projects by John Doe.",
+    "url": "https://www.johndoe.dev/projects.html",
+    "author": {
+      "@type": "Person",
+      "name": "John Doe",
+      "url": "https://www.johndoe.dev"
+    }
+  }
+  </script>
+
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💼</text></svg>">
+</head>
+<body>
+  <!-- Skip Navigation -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Site Header -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="index.html" class="site-logo" aria-label="John Doe — Home">
+        JD
+      </a>
+
+      <button
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="main-navigation"
+        aria-label="Toggle main navigation menu"
+      >
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true" focusable="false">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+
+      <nav class="main-nav" id="main-navigation" role="navigation" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Breadcrumb -->
+  <nav aria-label="Breadcrumb" class="container">
+    <ol class="breadcrumb" style="list-style:none;padding:var(--spacing-md) 0;display:flex;gap:var(--spacing-sm);font-size:0.875rem;">
+      <li><a href="index.html">Home</a></li>
+      <li aria-hidden="true">/</li>
+      <li><a href="projects.html" aria-current="page" style="color:var(--color-secondary);">Projects</a></li>
+    </ol>
+  </nav>
+
+  <!-- Main Content -->
+  <main id="main-content" role="main">
+
+    <!-- Page Header -->
+    <section class="section" aria-labelledby="projects-heading">
+      <div class="container text-center">
+        <h1 id="projects-heading">My Projects</h1>
+        <p style="max-width:640px;margin:0 auto;">
+          A curated collection of work spanning accessible web apps, design systems,
+          and full-stack applications — each built with purpose and care.
+        </p>
+      </div>
+    </section>
+
+    <!-- Project Filter (accessible tab-style filter) -->
+    <section class="section" aria-labelledby="filter-heading" style="padding-top:0;">
+      <div class="container">
+
+        <h2 id="filter-heading" class="visually-hidden">Filter projects by category</h2>
+        <div role="tablist" aria-label="Project category filter" style="display:flex;flex-wrap:wrap;justify-content:center;gap:var(--spacing-sm);margin-bottom:var(--spacing-2xl);">
+          <button role="tab" aria-selected="true" aria-controls="panel-all" id="tab-all" class="btn btn-primary" tabindex="0">All</button>
+          <button role="tab" aria-selected="false" aria-controls="panel-all" id="tab-web" class="btn btn-outline" tabindex="-1">Web Apps</button>
+          <button role="tab" aria-selected="false" aria-controls="panel-all" id="tab-design" class="btn btn-outline" tabindex="-1">Design</button>
+          <button role="tab" aria-selected="false" aria-controls="panel-all" id="tab-oss" class="btn btn-outline" tabindex="-1">Open Source</button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div role="tabpanel" id="panel-all" aria-labelledby="tab-all" class="cards-grid">
+
+          <!-- Project 1 -->
+          <article class="card" aria-labelledby="proj-1-title" data-category="web">
+            <header>
+              <h3 id="proj-1-title">E-Commerce Platform</h3>
+              <p class="timeline-date">
+                <time datetime="2025">2025</time> · Web App
+              </p>
+            </header>
+            <p>
+              A fully accessible online marketplace built with React and Node.js.
+              Features real-time inventory, Stripe payments, and WCAG 2.1 AA
+              compliance throughout the checkout flow.
+            </p>
+            <ul class="tags" aria-label="Technologies used in E-Commerce Platform">
+              <li><span class="tag">React</span></li>
+              <li><span class="tag">Node.js</span></li>
+              <li><span class="tag">PostgreSQL</span></li>
+              <li><span class="tag">Stripe</span></li>
+            </ul>
+            <div style="display:flex;gap:var(--spacing-sm);flex-wrap:wrap;">
+              <a href="#" class="btn btn-outline" aria-label="View live demo of E-Commerce Platform" target="_blank" rel="noopener noreferrer">
+                Live Demo
+              </a>
+              <a href="#" class="btn btn-outline" aria-label="View source code for E-Commerce Platform on GitHub" target="_blank" rel="noopener noreferrer">
+                Source Code
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="card" aria-labelledby="proj-2-title" data-category="web">
+            <header>
+              <h3 id="proj-2-title">Health Dashboard</h3>
+              <p class="timeline-date">
+                <time datetime="2024">2024</time> · Web App
+              </p>
+            </header>
+            <p>
+              An interactive data visualization dashboard for healthcare providers,
+              enabling real-time patient monitoring with accessible charts and
+              keyboard-navigable data tables.
+            </p>
+            <ul class="tags" aria-label="Technologies used in Health Dashboard">
+              <li><span class="tag">Vue.js</span></li>
+              <li><span class="tag">D3.js</span></li>
+              <li><span class="tag">Python</span></li>
+              <li><span class="tag">FastAPI</span></li>
+            </ul>
+            <div style="display:flex;gap:var(--spacing-sm);flex-wrap:wrap;">
+              <a href="#" class="btn btn-outline" aria-label="View live demo of Health Dashboard" target="_blank" rel="noopener noreferrer">
+                Live Demo
+              </a>
+              <a href="#" class="btn btn-outline" aria-label="View source code for Health Dashboard on GitHub" target="_blank" rel="noopener noreferrer">
+                Source Code
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="card" aria-labelledby="proj-3-title" data-category="design">
+            <header>
+              <h3 id="proj-3-title">Aether Design System</h3>
+              <p class="timeline-date">
+                <time datetime="2024">2024</time> · Design
+              </p>
+            </header>
+            <p>
+              A comprehensive, accessibility-first design system with 60+ components,
+              built in Figma and coded in React with full ARIA support and automated
+              a11y testing.
+            </p>
+            <ul class="tags" aria-label="Technologies used in Aether Design System">
+              <li><span class="tag">Figma</span></li>
+              <li><span class="tag">React</span></li>
+              <li><span class="tag">Storybook</span></li>
+              <li><span class="tag">axe-core</span></li>
+            </ul>
+            <div style="display:flex;gap:var(--spacing-sm);flex-wrap:wrap;">
+              <a href="#" class="btn btn-outline" aria-label="View Aether Design System documentation" target="_blank" rel="noopener noreferrer">
+                Documentation
+              </a>
+              <a href="#" class="btn btn-outline" aria-label="View source code for Aether Design System on GitHub" target="_blank" rel="noopener noreferrer">
+                Source Code
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="card" aria-labelledby="proj-4-title" data-category="oss">
+            <header>
+              <h3 id="proj-4-title">a11y-audit-cli</h3>
+              <p class="timeline-date">
+                <time datetime="2023">2023</time> · Open Source
+              </p>
+            </header>
+            <p>
+              An open-source CLI tool that runs automated accessibility audits on
+              any URL, generating detailed WCAG 2.1 compliance reports in HTML,
+              JSON, and PDF formats.
+            </p>
+            <ul class="tags" aria-label="Technologies used in a11y-audit-cli">
+              <li><span class="tag">Node.js</span></li>
+              <li><span class="tag">Puppeteer</span></li>
+              <li><span class="tag">axe-core</span></li>
+              <li><span class="tag">CLI</span></li>
+            </ul>
+            <div style="display:flex;gap:var(--spacing-sm);flex-wrap:wrap;">
+              <a href="#" class="btn btn-outline" aria-label="View a11y-audit-cli on npm" target="_blank" rel="noopener noreferrer">
+                npm Package
+              </a>
+              <a href="#" class="btn btn-outline" aria-label="View source code for a11y-audit-cli on GitHub" target="_blank" rel="noopener noreferrer">
+                Source Code
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="card" aria-labelledby="proj-5-title" data-category="design">
+            <header>
+              <h3 id="proj-5-title">TravelMate App Redesign</h3>
+              <p class="timeline-date">
+                <time datetime="2023">2023</time> · Design
+              </p>
+            </header>
+            <p>
+              A complete UX redesign of a travel booking app, improving task
+              completion rate by 45% through user research, A/B testing, and
+              inclusive design patterns.
+            </p>
+            <ul class="tags" aria-label="Tools used in TravelMate redesign">
+              <li><span class="tag">Figma</span></li>
+              <li><span class="tag">User Research</span></li>
+              <li><span class="tag">Prototyping</span></li>
+              <li><span class="tag">A/B Testing</span></li>
+            </ul>
+            <div style="display:flex;gap:var(--spacing-sm);flex-wrap:wrap;">
+              <a href="#" class="btn btn-outline" aria-label="View TravelMate redesign case study" target="_blank" rel="noopener noreferrer">
+                Case Study
+              </a>
+              <a href="#" class="btn btn-outline" aria-label="View TravelMate prototype in Figma" target="_blank" rel="noopener noreferrer">
+                Figma Prototype
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 6 -->
+          <article class="card" aria-labelledby="proj-6-title" data-category="oss">
+            <header>
+              <h3 id="proj-6-title">SemanticForm.js</h3>
+              <p class="timeline-date">
+                <time datetime="2022">2022</time> · Open Source
+              </p>
+            </header>
+            <p>
+              A lightweight JavaScript library for building fully accessible forms
+              with automatic ARIA attributes, keyboard navigation, and inline
+              validation — zero dependencies.
+            </p>
+            <ul class="tags" aria-label="Technologies used in SemanticForm.js">
+              <li><span class="tag">TypeScript</span></li>
+              <li><span class="tag">ARIA</span></li>
+              <li><span class="tag">Web APIs</span></li>
+              <li><span class="tag">npm</span></li>
+            </ul>
+            <div style="display:flex;gap:var(--spacing-sm);flex-wrap:wrap;">
+              <a href="#" class="btn btn-outline" aria-label="View SemanticForm.js documentation" target="_blank" rel="noopener noreferrer">
+                Documentation
+              </a>
+              <a href="#" class="btn btn-outline" aria-label="View source code for SemanticForm.js on GitHub" target="_blank" rel="noopener noreferrer">
+                Source Code
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <aside class="section section-alt" aria-labelledby="cta-heading" role="complementary">
+      <div class="container text-center">
+        <h2 id="cta-heading">Have a Project in Mind?</h2>
+        <p>I'd love to hear about it. Let's discuss how we can bring your vision to life — accessibly.</p>
+        <a href="contact.html" class="btn btn-primary mt-md">Start a Conversation</a>
+      </div>
+    </aside>
+
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-content">
+
+        <section class="footer-section" aria-labelledby="footer-about">
+          <h4 id="footer-about">John Doe</h4>
+          <p>Full-stack developer &amp; UI/UX designer passionate about building accessible, user-first digital experiences.</p>
+        </section>
+
+        <nav class="footer-section" aria-labelledby="footer-nav">
+          <h4 id="footer-nav">Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <section class="footer-section" aria-labelledby="footer-contact">
+          <h4 id="footer-contact">Get In Touch</h4>
+          <address>
+            <p>Email: <a href="mailto:hello@johndoe.dev">hello@johndoe.dev</a></p>
+            <p>Location: San Francisco, CA</p>
+          </address>
+        </section>
+
+        <section class="footer-section" aria-labelledby="footer-social">
+          <h4 id="footer-social">Follow Me</h4>
+          <ul class="social-links" aria-label="Social media links">
+            <li>
+              <a href="https://github.com/johndoe" aria-label="GitHub profile" rel="noopener noreferrer" target="_blank">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://linkedin.com/in/johndoe" aria-label="LinkedIn profile" rel="noopener noreferrer" target="_blank">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://twitter.com/johndoe" aria-label="Twitter profile" rel="noopener noreferrer" target="_blank">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M23.953 4.57a10 10 0 0 1-2.825.775 4.958 4.958 0 0 0 2.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 0 0-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 0 0-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 0 1-2.228-.616v.06a4.923 4.923 0 0 0 3.946 4.827 4.996 4.996 0 0 1-2.212.085 4.936 4.936 0 0 0 4.604 3.417 9.867 9.867 0 0 1-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 0 0 7.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0 0 24 4.59z"/></svg>
+              </a>
+            </li>
+          </ul>
+        </section>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 John Doe. All rights reserved. Built with semantic HTML5 &amp; accessibility in mind.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

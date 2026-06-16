@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <!-- SEO Meta Tags -->
+  <title>Contact John Doe — Get In Touch | Portfolio</title>
+  <meta name="description" content="Contact John Doe for freelance projects, collaborations, or job inquiries. Send a message via the accessible contact form or reach out via email.">
+  <meta name="author" content="John Doe">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.johndoe.dev/contact.html">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Contact John Doe — Get In Touch | Portfolio">
+  <meta property="og:description" content="Contact John Doe for freelance projects, collaborations, or job inquiries.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.johndoe.dev/contact.html">
+  <meta property="og:image" content="https://www.johndoe.dev/images/og-image.jpg">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Contact John Doe",
+    "url": "https://www.johndoe.dev/contact.html",
+    "description": "Contact form for reaching out to John Doe regarding projects and collaborations.",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "John Doe",
+      "email": "hello@johndoe.dev",
+      "url": "https://www.johndoe.dev"
+    }
+  }
+  </script>
+
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💼</text></svg>">
+</head>
+<body>
+  <!-- Skip Navigation -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Site Header -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="index.html" class="site-logo" aria-label="John Doe — Home">
+        JD
+      </a>
+
+      <button
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="main-navigation"
+        aria-label="Toggle main navigation menu"
+      >
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true" focusable="false">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+
+      <nav class="main-nav" id="main-navigation" role="navigation" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Breadcrumb -->
+  <nav aria-label="Breadcrumb" class="container">
+    <ol class="breadcrumb" style="list-style:none;padding:var(--spacing-md) 0;display:flex;gap:var(--spacing-sm);font-size:0.875rem;">
+      <li><a href="index.html">Home</a></li>
+      <li aria-hidden="true">/</li>
+      <li><a href="contact.html" aria-current="page" style="color:var(--color-secondary);">Contact</a></li>
+    </ol>
+  </nav>
+
+  <!-- Main Content -->
+  <main id="main-content" role="main">
+
+    <!-- Page Header -->
+    <section class="section" aria-labelledby="contact-heading">
+      <div class="container text-center">
+        <h1 id="contact-heading">Get In Touch</h1>
+        <p style="max-width:640px;margin:0 auto;">
+          Have a project idea, want to collaborate, or just say hello?
+          Fill out the form below or reach me directly via email.
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact Info Cards -->
+    <section class="section" aria-labelledby="contact-info-heading" style="padding-top:0;">
+      <div class="container">
+        <h2 id="contact-info-heading" class="visually-hidden">Contact information</h2>
+        <div class="cards-grid" style="margin-bottom:var(--spacing-3xl);">
+
+          <article class="card" aria-labelledby="info-email-title">
+            <h3 id="info-email-title">Email</h3>
+            <p>
+              <a href="mailto:hello@johndoe.dev">hello@johndoe.dev</a>
+            </p>
+            <p>I typically respond within 24 hours.</p>
+          </article>
+
+          <article class="card" aria-labelledby="info-location-title">
+            <h3 id="info-location-title">Location</h3>
+            <p>San Francisco, CA</p>
+            <p>Available for remote work worldwide.</p>
+          </article>
+
+          <article class="card" aria-labelledby="info-availability-title">
+            <h3 id="info-availability-title">Availability</h3>
+            <p>
+              <strong style="color:var(--color-success);">Open to new projects</strong>
+            </p>
+            <p>Freelance &amp; full-time opportunities welcome.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Accessible Contact Form -->
+    <section class="section section-alt" aria-labelledby="form-heading">
+      <div class="container">
+        <h2 id="form-heading" class="section-title">Send Me a Message</h2>
+
+        <form
+          class="contact-form"
+          action="#"
+          method="post"
+          novalidate
+          aria-labelledby="form-heading"
+          aria-describedby="form-instructions"
+          id="contact-form"
+        >
+          <p id="form-instructions" class="visually-hidden">
+            All fields marked with an asterisk are required.
+            Use Tab to move between fields. Press Enter to submit.
+          </p>
+
+          <!-- Live region for form status announcements -->
+          <div
+            id="form-live-status"
+            role="status"
+            aria-live="polite"
+            aria-atomic="true"
+            class="visually-hidden"
+          ></div>
+
+          <!-- Name Field -->
+          <div class="form-group">
+            <label for="full-name">
+              Full Name
+              <span class="required-marker" aria-hidden="true">*</span>
+              <span class="visually-hidden">(required)</span>
+            </label>
+            <span class="help-text" id="name-help">Enter your first and last name.</span>
+            <input
+              type="text"
+              id="full-name"
+              name="fullName"
+              required
+              autocomplete="name"
+              aria-required="true"
+              aria-describedby="name-help name-error"
+              aria-invalid="false"
+              placeholder="e.g. Jane Smith"
+            >
+            <span class="error-message" id="name-error" role="alert">
+              Please enter your full name.
+            </span>
+          </div>
+
+          <!-- Email Field -->
+          <div class="form-group">
+            <label for="email">
+              Email Address
+              <span class="required-marker" aria-hidden="true">*</span>
+              <span class="visually-hidden">(required)</span>
+            </label>
+            <span class="help-text" id="email-help">We'll never share your email with anyone.</span>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              required
+              autocomplete="email"
+              aria-required="true"
+              aria-describedby="email-help email-error"
+              aria-invalid="false"
+              placeholder="e.g. jane@example.com"
+            >
+            <span class="error-message" id="email-error" role="alert">
+              Please enter a valid email address.
+            </span>
+          </div>
+
+          <!-- Phone Field (Optional) -->
+          <div class="form-group">
+            <label for="phone">
+              Phone Number
+              <span class="visually-hidden">(optional)</span>
+            </label>
+            <span class="help-text" id="phone-help">Optional — for urgent inquiries only.</span>
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              autocomplete="tel"
+              aria-describedby="phone-help"
+              placeholder="e.g. +1 (555) 123-4567"
+            >
+          </div>
+
+          <!-- Subject / Inquiry Type Fieldset -->
+          <fieldset>
+            <legend>
+              Inquiry Type
+              <span class="required-marker" aria-hidden="true">*</span>
+              <span class="visually-hidden">(required)</span>
+            </legend>
+            <div class="radio-group" role="radiogroup" aria-required="true">
+              <label>
+                <input type="radio" name="inquiryType" value="project" required>
+                Project Inquiry
+              </label>
+              <label>
+                <input type="radio" name="inquiryType" value="freelance">
+                Freelance Work
+              </label>
+              <label>
+                <input type="radio" name="inquiryType" value="job">
+                Job Opportunity
+              </label>
+              <label>
+                <input type="radio" name="inquiryType" value="other">
+                Other
+              </label>
+            </div>
+            <span class="error-message" id="inquiry-error" role="alert" style="margin-top:var(--spacing-sm);">
+              Please select an inquiry type.
+            </span>
+          </fieldset>
+
+          <!-- Budget Range (Select) -->
+          <div class="form-group">
+            <label for="budget">
+              Estimated Budget
+              <span class="visually-hidden">(optional)</span>
+            </label>
+            <span class="help-text" id="budget-help">Optional — helps me understand project scope.</span>
+            <select
+              id="budget"
+              name="budget"
+              aria-describedby="budget-help"
+            >
+              <option value="">— Select a range —</option>
+              <option value="under-5k">Under $5,000</option>
+              <option value="5k-10k">$5,000 – $10,000</option>
+              <option value="10k-25k">$10,000 – $25,000</option>
+              <option value="25k-50k">$25,000 – $50,000</option>
+              <option value="over-50k">Over $50,000</option>
+            </select>
+          </div>
+
+          <!-- Subject Line -->
+          <div class="form-group">
+            <label for="subject">
+              Subject
+              <span class="required-marker" aria-hidden="true">*</span>
+              <span class="visually-hidden">(required)</span>
+            </label>
+            <input
+              type="text"
+              id="subject"
+              name="subject"
+              required
+              aria-required="true"
+              aria-describedby="subject-error"
+              aria-invalid="false"
+              placeholder="e.g. E-commerce Platform Redesign"
+            >
+            <span class="error-message" id="subject-error" role="alert">
+              Please enter a subject for your message.
+            </span>
+          </div>
+
+          <!-- Message Textarea -->
+          <div class="form-group">
+            <label for="message">
+              Message
+              <span class="required-marker" aria-hidden="true">*</span>
+              <span class="visually-hidden">(required)</span>
+            </label>
+            <span class="help-text" id="message-help">
+              Minimum 20 characters. Describe your project or inquiry in detail.
+            </span>
+            <textarea
+              id="message"
+              name="message"
+              required
+              aria-required="true"
+              aria-describedby="message-help message-error message-count"
+              aria-invalid="false"
+              minlength="20"
+              maxlength="2000"
+              placeholder="Tell me about your project, timeline, and goals..."
+            ></textarea>
+            <span
+              class="help-text"
+              id="message-count"
+              aria-live="polite"
+              style="text-align:right;display:block;"
+            >0 / 2000 characters</span>
+            <span class="error-message" id="message-error" role="alert">
+              Please enter a message (minimum 20 characters).
+            </span>
+          </div>
+
+          <!-- Consent Checkbox -->
+          <div class="form-group">
+            <div class="checkbox-group">
+              <label>
+                <input
+                  type="checkbox"
+                  name="consent"
+                  id="consent"
+                  required
+                  aria-required="true"
+                  aria-describedby="consent-error"
+                >
+                I agree to the
+                <a href="#" aria-label="Read the privacy policy (opens in new tab)" target="_blank" rel="noopener noreferrer">privacy policy</a>
+                <span class="required-marker" aria-hidden="true">*</span>
+                <span class="visually-hidden">(required)</span>
+              </label>
+            </div>
+            <span class="error-message" id="consent-error" role="alert" style="margin-top:var(--spacing-sm);">
+              You must agree to the privacy policy to submit this form.
+            </span>
+          </div>
+
+          <!-- Submit Button -->
+          <div class="form-group">
+            <button type="submit" class="btn btn-primary" id="submit-btn">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+              Send Message
+            </button>
+            <button type="reset" class="btn btn-outline" id="reset-btn" style="margin-left:var(--spacing-sm);">
+              Clear Form
+            </button>
+          </div>
+
+          <!-- Status message area (visible after submit) -->
+          <div id="form-status" aria-live="assertive" aria-atomic="true"></div>
+
+        </form>
+      </div>
+    </section>
+
+    <!-- Additional Contact Methods -->
+    <aside class="section" aria-labelledby="alt-contact-heading" role="complementary">
+      <div class="container text-center">
+        <h2 id="alt-contact-heading">Prefer a Different Way to Connect?</h2>
+        <p>Find me on these platforms — I'm always happy to chat.</p>
+        <ul class="social-links" aria-label="Social media links" style="justify-content:center;margin-top:var(--spacing-xl);">
+          <li>
+            <a href="https://github.com/johndoe" aria-label="GitHub profile" rel="noopener noreferrer" target="_blank">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://linkedin.com/in/johndoe" aria-label="LinkedIn profile" rel="noopener noreferrer" target="_blank">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://twitter.com/johndoe" aria-label="Twitter profile" rel="noopener noreferrer" target="_blank">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M23.953 4.57a10 10 0 0 1-2.825.775 4.958 4.958 0 0 0 2.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 0 0-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 0 0-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 0 1-2.228-.616v.06a4.923 4.923 0 0 0 3.946 4.827 4.996 4.996 0 0 1-2.212.085 4.936 4.936 0 0 0 4.604 3.417 9.867 9.867 0 0 1-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 0 0 7.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0 0 24 4.59z"/></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </aside>
+
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-content">
+
+        <section class="footer-section" aria-labelledby="footer-about">
+          <h4 id="footer-about">John Doe</h4>
+          <p>Full-stack developer &amp; UI/UX designer passionate about building accessible, user-first digital experiences.</p>
+        </section>
+
+        <nav class="footer-section" aria-labelledby="footer-nav">
+          <h4 id="footer-nav">Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <section class="footer-section" aria-labelledby="footer-contact">
+          <h4 id="footer-contact">Get In Touch</h4>
+          <address>
+            <p>Email: <a href="mailto:hello@johndoe.dev">hello@johndoe.dev</a></p>
+            <p>Location: San Francisco, CA</p>
+          </address>
+        </section>
+
+        <section class="footer-section" aria-labelledby="footer-social">
+          <h4 id="footer-social">Follow Me</h4>
+          <ul class="social-links" aria-label="Social media links">
+            <li>
+              <a href="https://github.com/johndoe" aria-label="GitHub profile" rel="noopener noreferrer" target="_blank">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://linkedin.com/in/johndoe" aria-label="LinkedIn profile" rel="noopener noreferrer" target="_blank">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://twitter.com/johndoe" aria-label="Twitter profile" rel="noopener noreferrer" target="_blank">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M23.953 4.57a10 10 0 0 1-2.825.775 4.958 4.958 0 0 0 2.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 0 0-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 0 0-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 0 1-2.228-.616v.06a4.923 4.923 0 0 0 3.946 4.827 4.996 4.996 0 0 1-2.212.085 4.936 4.936 0 0 0 4.604 3.417 9.867 9.867 0 0 1-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 0 0 7.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0 0 24 4.59z"/></svg>
+              </a>
+            </li>
+          </ul>
+        </section>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 John Doe. All rights reserved. Built with semantic HTML5 &amp; accessibility in mind.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
